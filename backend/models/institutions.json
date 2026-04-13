@@ -1,0 +1,112 @@
+{
+  "institutions": [
+    {
+      "id": "inst_1763871066978",
+      "wallet": "0xfd46cFb5406CEF5Be1893464E37ac21b89DC63C5",
+      "institutionId": "uni_001",
+      "name": "Abishek G",
+      "email": "uni1@gmail.com",
+      "address": "10 Raja nagar church bus stop, 88 Veppampattu",
+      "website": "",
+      "signature": "0x5d254118f2e3b247eb3aa1b34eb064c051afa1fc0e109b48c5ec71769ccc970e59e84368a7cd11d5c60b5689cda489f3bee54898854f5607ad31172668686b951c",
+      "status": "approved",
+      "createdAt": "2025-11-23T04:11:06.978Z",
+      "updatedAt": "2025-11-23T04:11:36.148Z"
+    },
+    {
+      "id": "inst_1764428177281",
+      "wallet": "0x38Fb4cFaa869FfD3A57A81F7b30894BF21f0bF75",
+      "institutionId": "UNI_2",
+      "name": "UNIVERSITY_2",
+      "email": "uni2@gmail.com",
+      "address": "test address2, test 2, test",
+      "website": "https://uni2.com",
+      "signature": "0x1bc0f8213d1dbfb45869e2a960fdb50263a4bc2593ab1ac6b6b0f3884870681310526ac8a2d9b0b488924eaf366930919544647aead0eb63ca6382f014a4150a1c",
+      "status": "approved",
+      "createdAt": "2025-11-29T14:56:17.281Z",
+      "updatedAt": "2025-11-29T15:24:25.016Z"
+    },
+    {
+      "id": "inst_1767697450419",
+      "wallet": "0xD8B78A01Be9C62DaC8e2A73e0fCb093E47F0de22",
+      "institutionId": "002u002",
+      "name": "u2",
+      "email": "u2@gmail.com",
+      "address": "u2",
+      "website": "",
+      "signature": "0x36199659ff3c85bdad66e5c299a044723ccf4e9804ecdbb9cf8873f7b6103e86402b3ef06df083a873390791687045aec02e3f50eb7498041cd185a76de69e561b",
+      "status": "approved",
+      "createdAt": "2026-01-06T11:04:10.419Z",
+      "updatedAt": "2026-01-06T11:06:29.118Z"
+    },
+    {
+      "id": "inst_1767713146492",
+      "wallet": "0x751791c761F3A0ca9d57527a2D5AC9275BC34A3C",
+      "institutionId": "0303",
+      "name": "ins3",
+      "email": "ins3@gmail.com",
+      "address": "ins3",
+      "website": "",
+      "signature": "0x473a6018d36b542b7b64d5219991c5750b3f32b92ae4f0328fbaf4c4d8cd35f144043caa9db344b2881a5744c5fbb086c352ef92a12e66f43d0eb77499e5c5c31b",
+      "status": "approved",
+      "createdAt": "2026-01-06T15:25:46.492Z",
+      "updatedAt": "2026-01-06T15:26:39.850Z"
+    },
+    {
+      "id": "inst_1767714132138",
+      "wallet": "0xEf863996f87B055653Fdea721998a83c3E11a95F",
+      "institutionId": "0404",
+      "name": "ins4",
+      "email": "ins4@gmail.com",
+      "address": "ins4",
+      "website": "",
+      "signature": "0x4ff6b34e0670eb61abffcf2cd3c3c15ca5a44a127c3710637d8e539740b40bbc0f6ba622e4a9fc1a219f9c460b02beb903daafb17e1615858eae06c0cf11a1461c",
+      "status": "rejected",
+      "rejectionReason": "dumb",
+      "createdAt": "2026-01-06T15:42:12.138Z",
+      "updatedAt": "2026-01-06T15:42:58.343Z"
+    },
+    {
+      "id": "inst_1767714294207",
+      "wallet": "0xED06590EEa3D65d7F6dE119Ce7819a27A20Ad04A",
+      "institutionId": "005005",
+      "name": "0505",
+      "email": "sdvub@gmail.com",
+      "address": "fgwrg",
+      "website": "",
+      "signature": "0xda4e78041b65de2eec3902bc777362d9d2d7bd9b3650ef77f866da4b2e9180e163659e094a7532097ae3eedc41dab141f04e3525efd62e70f51568ea6e5ead021b",
+      "status": "rejected",
+      "rejectionReason": "ddd",
+      "createdAt": "2026-01-06T15:44:54.207Z",
+      "updatedAt": "2026-01-06T15:46:20.761Z"
+    },
+    {
+      "id": "inst_1767762034494",
+      "wallet": "0xa48D522f1Fc910c6fd805bBe312183523785B393",
+      "institutionId": "1108",
+      "name": "JEC",
+      "email": "u2@gmail.com",
+      "address": "tg4hy46",
+      "website": "",
+      "signature": "0x0ca2954288522b47b45da6d9dad54ec54e24be70cc11ba04aad26bfad6bae7c230337f673e43ce0194d69a88803787470bdb5ff443664ec87bd54981047f2a381b",
+      "status": "approved",
+      "rejectionReason": null,
+      "createdAt": "2026-01-07T05:00:34.494Z",
+      "updatedAt": "2026-01-07T05:02:04.381Z"
+    },
+    {
+      "id": "inst_1771693235017",
+      "wallet": "0x670C5b9Ef4AAB217A17Df736b8eF9F0d9924Cf37",
+      "institutionId": "AZK-007",
+      "name": "AZK007",
+      "email": "azk@gmail.com",
+      "address": "frwihw wfehwi aieur w iouih wer ",
+      "website": "",
+      "signature": "0x908f9e4bc7e6c95d9ad05080d64cd05de7eeb88de72bc781ed19615adba76c3f26547314993f846376f7cb7019516a266a08ccb38652fd27febec8fd48f130ff1c",
+      "status": "rejected",
+      "rejectionReason": "boo...hahaha",
+      "createdAt": "2026-02-21T17:00:35.068Z",
+      "updatedAt": "2026-02-21T17:09:03.980Z"
+    }
+  ]
+}

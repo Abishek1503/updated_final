@@ -1,0 +1,17 @@
+{
+  "institutions": [
+    {
+      "id": "inst_1763788143084",
+      "wallet": "0xfd46cFb5406CEF5Be1893464E37ac21b89DC63C5",
+      "institutionId": "uni_001",
+      "name": "uni1",
+      "email": "uni1@gmail.com",
+      "address": "10adkfjn afj ijn afdga ",
+      "website": "",
+      "signature": "0x5d254118f2e3b247eb3aa1b34eb064c051afa1fc0e109b48c5ec71769ccc970e59e84368a7cd11d5c60b5689cda489f3bee54898854f5607ad31172668686b951c",
+      "status": "pending",
+      "createdAt": "2025-11-22T05:09:03.084Z",
+      "updatedAt": "2025-11-22T05:09:03.084Z"
+    }
+  ]
+}
